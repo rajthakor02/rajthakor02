@@ -34,7 +34,7 @@
 ### 🌐 Connect with Me
 <!-- Replace YOUR_USERNAME with your real profile links -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](rajpatanvadiya5060@gmail.com)
 
 <!--
 **rajthakor02/rajthakor02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
