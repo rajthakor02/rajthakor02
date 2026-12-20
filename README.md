@@ -2,7 +2,6 @@
 
 BTech CSE student from Gujarat, India. I build backend systems in Python and explore AI/ML and data analysis.
 
-I'm looking for internship / entry-level developer opportunities.
 
 ## Tech Stack
 
